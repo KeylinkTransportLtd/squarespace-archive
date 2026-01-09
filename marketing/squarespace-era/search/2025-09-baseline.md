@@ -1,6 +1,6 @@
 ---
 created: "2025-09-15"
-updated: "2025-10-08"
+updated: "2025-09-15"
 record_type: "Search export"
 period: "2025-09"
 ---
@@ -32,5 +32,3 @@ The homepage takes impressions and not clicks. Page four is invisible to most pe
 dry van abbotsford, trucking company abbotsford, cross border trucking bc, ftl carrier vancouver, sumas crossing wait.
 
 Three of those five have no page that answers them.
-
-**8 October.** Second export. Homepage impressions up to 2,910 and the average position is 33.8, so it is moving and not fast enough. The SERVICES page is the one to work on now, it sits above everything on position and gets nothing. Rewrote the title and H1 to name the lanes and it went up the following week. Kept the original numbers above as they were.

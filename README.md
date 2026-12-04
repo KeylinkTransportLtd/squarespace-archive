@@ -1,6 +1,6 @@
 # Keylink Transport: keylinktransport.ca
 
-This repository holds the public site while it runs on Squarespace, from the domain move on 21 July 2025.
+This repository holds the public site while it ran on Squarespace, from the domain move on 21 July 2025 to the last day on the platform, 24 March 2026. It is closed: the site now runs from a build in a separate repository.
 
 ## Why the domain moved
 

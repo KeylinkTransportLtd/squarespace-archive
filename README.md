@@ -2,7 +2,7 @@
 
 This repository holds the public site while it ran on Squarespace, from the domain move on 21 July 2025 to the last day on the platform, 24 March 2026. It is closed: the site now runs from a build in a separate repository.
 
-The folder was opened on 25 March 2026, two days after the last edit on the platform, so that the pages and the search work did not live only inside Squarespace. The commits start in July 2025 because that is when the pages went up.
+Folder made on 25 Mar 2026 when the platform closed. Posts are dated from 2025 because that is when they went up. Repo date is only when the folder got made.
 
 ## Why the domain moved
 

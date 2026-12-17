@@ -30,7 +30,7 @@ The .com was a holding page that redirected to a lander. It had no quote form an
 
 ## Contact on the site
 
-Dispatch 778-549-8334, 05:30 to 18:00 Monday to Friday. 2629 Progressive Way Unit A, Abbotsford BC V2T 6H8.
+Dispatch 778-549-8334, 05:30 to 18:00 Monday to Friday. (549 was the line on the Squarespace site. Before and after it was 778-666-3626.) 2629 Progressive Way Unit A, Abbotsford BC V2T 6H8.
 
 ## Where this leads
 
